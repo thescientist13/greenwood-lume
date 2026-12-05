@@ -8,14 +8,15 @@
     "start": "greenwood build && greenwood serve",
     "build": "greenwood build",
     "serve": "greenwood serve",
-    "check": "tsc"
+    "check": "tsc",
+    "postinstall": "patch-package"
   },
   "dependencies": {
-    "lume": "^0.3.0-alpha.44",
-    "three": "^0.174.0"
+    "lume": "^0.3.0-alpha.44"
   },
   "devDependencies": {
     "@greenwood/cli": "~0.35.0-alpha.5",
+    "patch-package": "^8.0.1",
     "typescript": "^5.9.2"
   }
 }
