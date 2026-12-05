@@ -246,7 +246,7 @@ Some tasks and questions for Greenwood to investigate
 1. [x] Are array based export conditions supported? - https://github.com/ProjectEvergreen/greenwood/issues/1591
     - kind of... but seemingly they are not documented for a reason based on chats with NodeJS friends
     - that said, they are spec'd and know to some degree, so perhaps some basic support could be added to Greenwood
-1. [ ] inline `<script>` tags breaks during production build - https://github.com/thescientist13/greenwood-lume/issues/3
+1. [x] inline `<script>` tags breaks during production build - https://github.com/thescientist13/greenwood-lume/issues/3
 
 ### Lume (and friends)
 
@@ -260,11 +260,13 @@ Should open upstream issues for each.
 
 #### Lume
 
-1. [ ] ⚠️ (Lume) Explicitly call-out **three** as needing to be manually installed by the user - https://github.com/lume/lume.github.io/issues/3
+> Resolved by Greenwood - 
+
+1. [x] ✅ (Lume) Explicitly call-out **three** as needing to be manually installed by the user - https://github.com/lume/lume.github.io/issues/3
 
 #### @jridgewell
 
-1. [ ] ⚠️ (@jridgewell packages) Move away from "discontinued" array / fallback export conditions (support added to Greenwood for now)
+1. [x] ⚠️ (@jridgewell packages) Move away from "discontinued" array / fallback export conditions (support added to Greenwood for now)
 
 #### csstype
 
