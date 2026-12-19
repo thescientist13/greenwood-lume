@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "A demonstration repo of Greenwood and Lume",
   "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "greenwood develop",
     "start": "greenwood build && greenwood serve",
@@ -11,11 +14,10 @@
     "check": "tsc"
   },
   "dependencies": {
-    "lume": "^0.3.0-alpha.44",
-    "three": "^0.174.0"
+    "lume": "^0.3.0-alpha.44"
   },
   "devDependencies": {
-    "@greenwood/cli": "~0.35.0-alpha.5",
+    "@greenwood/cli": "~0.35.0",
     "typescript": "^5.9.2"
   }
 }
