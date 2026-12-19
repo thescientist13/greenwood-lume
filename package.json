@@ -17,7 +17,7 @@
     "lume": "^0.3.0-alpha.44"
   },
   "devDependencies": {
-    "@greenwood/cli": "~0.35.0-alpha.6",
+    "@greenwood/cli": "~0.35.0",
     "typescript": "^5.9.2"
   }
 }
